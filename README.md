@@ -2,7 +2,7 @@
 
 [Play Miso Diner](https://parvgotnerfed-dev.github.io/miso-diner/)
 
-Cook with Miso, the ginger cat, in 50 timed shifts. Discover 80 dishes and drinks. You can practice a burger and a fountain drink without a clock from the help screen.
+Cook with Miso, the ginger cat, in 50 timed shifts on a garden terrace. Miso walks to the stations you choose, carries ingredients and hands dishes to your guests. Discover 80 dishes and drinks. You can practice a burger and a fountain drink without a clock from the help screen.
 
 ## Running the counter
 
@@ -11,7 +11,7 @@ Cook with Miso, the ginger cat, in 50 timed shifts. Discover 80 dishes and drink
 - Tray tags identify the cooking equipment. The pan, pot, fryer, steamer and oven start when you drop in food. Move it to a plate after the ding and before it burns.
 - Add toppings straight to the same plate. Ingredients can go on in any order. Two plates let you prep ahead.
 - Tap the fountain to fill a cup. Take bottled water straight from the cooler. Put ingredients for blended drinks in the mixer and serve straight from it.
-- Drag the plate or drink to the customer. Tap their coins before they disappear. Fast service earns two extra coins.
+- Drag the plate or drink to the customer. Payment goes straight into the till. Fast service earns two extra coins.
 - Move burned food and mistakes to the bin. Hit the earnings target before closing to unlock the next round.
 
 ## Running locally
