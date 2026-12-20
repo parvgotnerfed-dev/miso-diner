@@ -1159,7 +1159,7 @@ app.addEventListener('pointerup',ev=>{
 });
 app.addEventListener('pointercancel',resetHand);
 app.addEventListener('contextmenu',ev=>{if(ev.target.closest('[data-id]'))ev.preventDefault()});
-app.addEventListener('click',ev=>{const b=ev.target.closest('[data-id]');if(b&&ev.detail===0)tap(b.dataset.id)});
+app.addEventListener('click',ev=>{const b=ev.target.closest('[data-id]');if(b&&ev.detail===0&&!ev.pointerType&&!ev.sourceCapabilities?.firesTouchEvents&&!ev.clientX&&!ev.clientY)tap(b.dataset.id)});
 function update(dt){
  const G=game;G.elapsed+=dt;let last=Math.ceil(G.time);
  if(!G.lesson)G.time=Math.max(0,G.time-dt);
