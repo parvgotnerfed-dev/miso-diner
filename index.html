@@ -136,8 +136,6 @@ small{display:block;font-size:13px;color:#986645}
 .met u{background:#46c895}
 #clock.low{color:#d53f30}
 .window{position:relative;overflow:hidden;background:#abebeb;--line:74%}
-.view{position:absolute;width:100%;height:100%;object-fit:cover;top:0;left:0}
-.window .awning{height:16%;top:-8%;z-index:0}
 .pass{border-bottom:4px solid #86422f}
 .seats{position:relative;display:flex;align-items:stretch;justify-content:center;height:100%;gap:clamp(6px,2vw,30px);max-width:1160px;margin:auto;padding:0 1.8%}
 .seat,.seat:active:enabled{position:relative;display:flex;flex:1;max-width:min(38vh,340px);min-width:0;background:none;border:none;box-shadow:none;padding:0;translate:none}
@@ -152,7 +150,6 @@ small{display:block;font-size:13px;color:#986645}
 .dish{gap:.3em;font-size:clamp(14px,min(2.45vh,1.9vw),25px);-webkit-text-stroke:.4px}
 .dish .food{width:min(6vh,5vw);height:min(6vh,5vw)}
 .ticket .bar{position:relative;height:8px;width:91%;margin:.28vh auto 0}
-.thanks{position:absolute;top:16%;background:#fffbe3;padding:.45em .8em;border:var(--edge);border-radius:30px;font-size:min(4vh,5vw);rotate:-6deg}
 .pop{position:absolute;z-index:6;top:55%;background:#198463;color:white;font-size:clamp(16px,2.4vh,22px);padding:.3em .62em;border-radius:30px;pointer-events:none;animation:pop 1s both;white-space:nowrap}
 .bad{background:#c23e35}
 @media(max-height:590px) and (min-aspect-ratio:1/1){
@@ -188,12 +185,7 @@ small{display:block;font-size:13px;color:#986645}
 .hud{justify-content:center;gap:clamp(10px,2vw,36px);padding:0 2vw}
 .hud .cookbook{background:#98e5ce;box-shadow:inset 0 -4px #53b7aa,0 3px var(--ink)}
 .window{background:var(--sky);--line:88%}
-.window .awning{filter:hue-rotate(var(--scheme)) drop-shadow(0 5px #934f3722)}
-.view{height:110%;width:100%;left:50%;translate:-50% 0;min-width:max(100%,137vh)}
 .pass{background:linear-gradient(#ffe19b 0 28%,#dc8d4d 29% 48%,#b96239 49%);z-index:0}
-.chefSpot{position:absolute;left:1%;bottom:9%;width:var(--chef);height:82%;transform-origin:center bottom;pointer-events:none}
-.chefSpot .chef{height:100%;width:100%;max-height:22vw;position:absolute;bottom:0;filter:drop-shadow(0 4px #75472d26)}
-.chefSpot b{position:absolute;left:50%;bottom:-7%;transform:translateX(-50%) rotate(-4deg);padding:.07em 1em;border-radius:30px;background:#fff2ac;font-size:var(--label);border:2.5px solid var(--ink);letter-spacing:.03em;box-shadow:0 2px #a6633e}
 .seats{margin-left:var(--chef);width:calc(99% - var(--chef));justify-content:space-evenly;max-width:none;gap:1vw;padding:0 2.5% 0 0}
 button.piece,button.piece:active:enabled,button.piece:hover:enabled{box-shadow:none;border:0;translate:none;position:relative;display:flex;align-items:center;justify-content:center;background:none;color:var(--ink);padding:0;min-width:0;min-height:0;border-radius:12px;touch-action:none}
 button.piece:hover:enabled{filter:brightness(1.05)}
@@ -206,8 +198,6 @@ button.piece.target{animation:pulse 1.1s ease-in-out infinite;outline:3px solid 
 .guest{height:55%;bottom:9%}
 .ticket{top:5%;padding:1% 3% 2.7%;min-height:30%;width:95%;border-radius:19px;gap:0}
 .ticket .bar{height:7px}
-.money{display:flex;align-items:center;justify-content:center;position:absolute;bottom:5%;width:75%;background:#ffdb4f;border:var(--edge);border-radius:50px;font-size:clamp(18px,3.6vh,36px);box-shadow:inset 0 -6px #f7a131,0 3px var(--ink);gap:8%;padding:.16em 0 .36em;animation:jump .86s infinite}
-.money .bar{bottom:1px;width:70%;left:15%}
 .bench{background:repeating-linear-gradient(0deg,#ffdc9d55 0 3px,transparent 3px 8px),repeating-linear-gradient(0deg,#e28552 0 3px,#ffbe79 3px 62px,#ffce89 63px 126px);position:relative;min-height:0}
 .work{width:min(100%,1660px);height:100%;margin:auto;display:grid;grid-template-columns:calc(30% + 2% * var(--tools)) 1fr 19% 7%;gap:1.4%;padding:1.4vh 2.2% 2vh}
 .range,.boards,.drinks,.rack{min-width:0;min-height:0;display:grid;position:relative}
@@ -268,9 +258,6 @@ button.tray.held{border-color:#ffc109;background:#fff3bb}
  .hud .circle{font-size:clamp(13px,3.55vw,19px);width:clamp(30px,8vw,45px);border-width:2px}
  .hud .circle:last-child{margin:0}
  .earn{min-width:17vw}
- .chefSpot{left:0;width:26%;height:72%}
- .chefSpot .chef{max-height:46vw;width:128%;left:-18%}
- .chefSpot b{bottom:-6%;padding:.15em .66em}
  .seats{gap:1vw;padding-right:1vw}
  .ticket{padding:2px 2px 5px;gap:0;top:5%;border-radius:13px;width:100%;border-width:2px;min-height:35%}
  .ticket:after{width:8px;height:8px;border-width:2px;margin-top:-4px}
@@ -278,7 +265,6 @@ button.tray.held{border-color:#ffc109;background:#fff3bb}
  .dish .food{width:4.6vh;height:4.6vh}
  .ticket .bar{height:5px}
  .guest{height:46%}
- .money{font-size:16px;width:94%;border-width:2px}
  .work{grid-template-columns:1fr 1fr .55fr;grid-template-rows:50% 48%;gap:2% 2%;padding:1.5vh 2.5% 1.6vh}
  .range{grid-area:1/1/2/4;border-radius:16px;border-width:2px;padding:0 2% 1%;box-shadow:inset 0 -4px #338485,0 3px #4a4d46}
  .boards{grid-area:2/1/3/2;border-width:2px;border-radius:15px;grid-template-columns:1fr 1fr}
@@ -300,14 +286,12 @@ button.tray.held{border-color:#ffc109;background:#fff3bb}
  .many .tray .stock{height:79%;width:70%;left:19%;top:2%}
  .lessonGuide{font-size:clamp(13px,3vw,18px)}
  .lessonGuide button{flex:none}
- .window .view{width:auto;min-width:100%}
 }
 @media(max-width:550px) and (max-aspect-ratio:6/5){
  .work{grid-template-columns:46% 36% 14%}
  .plate>b,.drinks b{font-size:clamp(10px,2.7vw,14px)}
  .many .dish .food{height:3.6vh}
  .tray b{padding:.12em .32em}
- .chefSpot{bottom:10%}
 }
 @media(max-height:600px) and (min-aspect-ratio:6/5){
  #kitchen{--label:clamp(10px,1.55vw,14px);--top:11%;--win:35%;--shelf:21%}
@@ -325,24 +309,15 @@ button.tray.held{border-color:#ffc109;background:#fff3bb}
  .range,.boards{border-width:2px;border-radius:12px}
  .range{box-shadow:0 3px #305b5d}
  .lessonGuide{font-size:13px}
- .money{font-size:15px;width:61%}
  .supply{padding:1.5vh 2% 2vh}
 }
-.chefSpot{left:1.8%;bottom:10.2%}
-.chefSpot .chef{height:auto;max-height:100%;width:100%;overflow:visible}
-.chefSpot b{bottom:-8%}
-.chefSpot .chef .wave{animation-name:stir}
 @keyframes stir{0%,62%,100%{transform:rotate(3deg)}20%{transform:rotate(13deg)}38%{transform:rotate(1deg)}50%{transform:rotate(14deg)}}
 @media(max-aspect-ratio:6/5){
- .chefSpot{left:.6%;width:24%;bottom:10.5%}
- .chefSpot .chef{left:0;width:100%;max-height:100%;height:auto}
- .chefSpot b{bottom:-7%}
  #kitchen.compact .rack{grid-template-rows:repeat(2,minmax(0,1fr))}
  #kitchen.compact{--shelf:24%;--win:28%}
  .boards .food{max-height:20vw}
 }
 @media(min-aspect-ratio:6/5) and (max-height:600px){
- .chefSpot b{font-size:10px;padding:0 .6em;bottom:-10%}
  .cooker .heat{bottom:22%;width:72%;left:14%}
  .drinks b{font-size:10px;white-space:nowrap;padding:2px}
 }
@@ -363,8 +338,6 @@ button.tray.held{border-color:#ffc109;background:#fff3bb}
  .trim.right{right:1%;rotate:8deg}
 }
 @media(max-aspect-ratio:6/5){
- .chefSpot .chef{width:112%;left:-5%}
- .chefSpot{left:.8%}
 }
 .cooker.Pot .inset{height:35%;top:10%}
 .cooker.Oven .inset{height:34%;top:16%}
@@ -373,6 +346,162 @@ button.tray.held{border-color:#ffc109;background:#fff3bb}
 @keyframes whirl{to{rotate:360deg}}
 .cooker.Fryer .inset{top:10%;height:37%}
 .cooker[data-state=cooking]:is(.Pot,.Fryer) .inset:after{content:"";position:absolute;top:53%;left:20%;width:8px;height:8px;border-radius:50%;background:#fff9;box-shadow:11px -7px #ffffff77,18px 3px #ffffff88,33px -1px #ffffffaa,42px -4px #ffffff66;animation:jump .45s infinite}
+/* Garden café */
+#kitchen{--ink:#542f43;--win:40%;--shelf:21%;--trim:#814554;--night:#503550;--pearl:#fff7df;--plank:#b46968;color:var(--ink);background:#d28c76}
+#kitchen.many{--win:37%;--shelf:28%}
+#kitchen.lesson{--win:40%}
+.hud{color:#fff7df;background:linear-gradient(#82516c 0 5%,#553650 6%,#533249 91%,#85505d 92% 96%,#ffca8f 97%);border:0;box-shadow:0 3px #683747,0 7px #583f541c;gap:min(2vw,28px);position:relative}
+.roundTag{border-block:1px dashed #fad49799;padding:.3em .28em;letter-spacing:.02em;color:#ffe8c2}
+.hud:before,.hud:after{content:'✦';font-size:1.3em;color:#ffda85;position:absolute;left:5%;text-shadow:26px 6px #e3a490,-25px 6px #e3a490;transform:scale(.72)}
+.hud:after{left:auto;right:5%}
+.hud .circle{color:#53324a;border:2px solid #392137;box-shadow:inset 0 -4px #ebb99b,0 2px #352232}
+.hud .cookbook{background:#feb5c3;box-shadow:inset 0 -4px #dc778e,0 2px #352232}
+.hud .earn span{color:#f7d1bc}
+.hud .earn{color:#ffdf85;min-width:clamp(145px,21vw,290px)}
+.hud .earn i{background:#382039;border:1px solid #c88b89}
+.hud .earn u{background:linear-gradient(90deg,#ff9d5c,#ffdd77)}
+.hud .earn.met u{background:#8fedd0}
+.hud .earn.met{color:#aaf3d9}
+#clock.low{color:#ff999d}
+.window{background:#edbbab;position:relative;overflow:hidden}
+.panorama{position:absolute;inset:0 0 34%;overflow:hidden}
+.hills{width:100%;height:100%;position:absolute;inset:0}
+.festoon{width:100%;height:29%;position:absolute;top:0;left:0}
+.bulb:nth-child(odd),.twinkle{animation:lit 2.2s infinite alternate ease-in-out}
+@keyframes lit{to{opacity:.62}}
+.curtains{position:absolute;height:106%;width:auto;left:-1%;bottom:0;filter:drop-shadow(2px 4px #5e365125)}
+.curtains:last-child{left:auto;right:-1%;scale:-1 1}
+.tiles{position:absolute;inset:75% 0 0;overflow:hidden;background:#ebbfbc;box-shadow:inset 0 7px #8450664d}
+.tiles:before{content:"";position:absolute;inset:-200% -10% -40%;transform:perspective(520px) rotateX(57deg);transform-origin:50% 100%;background:repeating-conic-gradient(#ecd2dc 0 25%,#c3a2c3 0 50%) 50% 0 / clamp(62px,11vw,155px) clamp(62px,11vw,155px);opacity:.95}
+.tiles:after{content:"";position:absolute;inset:0;background:linear-gradient(#60325550,transparent 48%,#ffdf9f42)}
+.rail{position:absolute;inset:65% 0 23%;background:linear-gradient(#ffcf96 0 16%,#e99a73 17% 32%,#89485a 33% 42%,#bd6b69 43% 88%,#94415b 90%);border-block:3px solid #713f4f;z-index:1}
+.rail:after{content:"";position:absolute;bottom:14%;left:0;width:100%;height:32%;background:radial-gradient(ellipse closest-side,#f9ab7b 38%,transparent 45%) 0 0/3.8vh 100%}
+.seats{margin:auto;padding:0 4%;max-width:1200px;width:82%;height:70%;justify-content:space-evenly;gap:2vw;z-index:2;pointer-events:none}
+.seat{pointer-events:auto;max-width:min(34vh,305px)}
+.seat:disabled{pointer-events:none}
+.seats .ticket{top:4%;border:2.5px solid #693647;box-shadow:0 3px #663d4d,0 7px #66384c22,inset 0 -3px #f8dbc3;min-height:32%;width:94%;border-radius:23px;padding:1.5% 3% 3%}
+.ticket:after{background:#fffbed;border-color:#693647}
+.ticket .bar{border-color:#b57971;background:#ffe5d5}
+.ticket .dish{font-size:clamp(13px,2.12vh,23px)}
+.dish .food{height:5.5vh;width:5.5vh}
+.seats .guest{height:54%;bottom:1%;filter:drop-shadow(0 3px #65414738)}
+.depart{position:absolute;top:0;height:100%;animation:depart .72s ease-in forwards;pointer-events:none}
+.depart span{position:absolute;display:flex;align-items:center;gap:6px;left:50%;transform:translateX(-50%);top:13%;font-size:clamp(15px,3.5vh,28px);padding:.14em .55em;color:#582444;border:2px solid #713447;border-radius:99px;background:#ffe484;box-shadow:0 3px #763659}
+.depart span svg{width:1em;height:1em}
+@keyframes depart{0%{opacity:1}25%{translate:0 -6px}65%{opacity:1}100%{translate:0 17%;opacity:0}}
+/* Chef track */
+#runner{position:absolute;bottom:1.5%;height:50%;aspect-ratio:1;z-index:4;pointer-events:none;transform:translateX(-50%);filter:drop-shadow(0 2px #67405935)}
+#runner *{pointer-events:none}
+#runner .shadow{position:absolute;bottom:0;left:22%;width:56%;height:12%;background:#52314a4d;border-radius:50%}
+.stride,.pose,.mascot,.mitts,.mitts svg{position:absolute;inset:0;height:100%;width:100%;transform-origin:50% 92%}
+.mitts{display:none}
+.loaded .mitts{display:block}
+.leftward .mascot{scale:-1 1}
+.tail,.muzzle,.arms,.stepOne,.stepTwo{transform-box:fill-box}
+.tail{transform-origin:right bottom;animation:swish 1.55s infinite alternate ease-in-out}
+.muzzle{transform-origin:center bottom;animation:glance 3.3s ease-in-out infinite}
+@keyframes swish{to{rotate:14deg}}
+@keyframes glance{40%{rotate:3deg;translate:0 3px}80%{rotate:-3deg}}
+.arms{transform-origin:50% 30%;animation:bob 2s ease-in-out infinite}
+.loaded .arms{animation:none;scale:.88 1}
+.walking .stride{animation:scurry .29s ease-in-out infinite}
+.walking .stepOne,.walking .stepTwo{transform-origin:center top;animation:walk .29s infinite ease-in-out}
+.walking .stepTwo{animation-delay:-.145s}
+@keyframes walk{0%,100%{rotate:-23deg}50%{rotate:27deg;translate:0 -13%}}
+@keyframes scurry{0%,100%{rotate:4deg}25%,75%{translate:0 -4%}50%{rotate:-4deg}}
+#runner[data-pose=reach] .pose,#runner[data-pose=place] .pose{animation:bend .16s ease-in-out}
+@keyframes bend{50%{transform:translateY(4%) rotate(8deg) scaleY(.86)}}
+.parcel{position:absolute;top:51%;left:29%;width:42%;height:37%}
+.parcel svg,.transfer svg{position:absolute;width:100%;height:100%;filter:drop-shadow(0 2px 1px #6c354849)}
+.transfer{pointer-events:none;z-index:8;position:absolute}
+#kitchen:has(+dialog[open]) *{animation-play-state:paused}
+.bench{background:linear-gradient(122deg,#ffedab40,transparent 45%,#bd6a7133),repeating-linear-gradient(0deg,#bd6761 0 2px,#ffbc90 2px 6px,#f5a37a 7px 61px);border-top:4px solid #7f4250;box-shadow:inset 0 5px #ffdf9b,inset 0 -5px #c16b63}
+.work{padding:1.65vh 2.5% 1.95vh}
+.range{background:linear-gradient(155deg,#accbe0,#7897b6);border:3px solid #55364c;box-shadow:inset 0 5px #d1e9ee,inset 0 -8px #6177a0,0 4px #594a70,0 7px #5d394b;border-radius:24px}
+.range:after{height:4px;background:#f7f5f6a1}
+.boards{background:linear-gradient(90deg,#fff7df55 50%,transparent 50%),linear-gradient(#fff7df55 50%,transparent 50%),#f18490;background-size:clamp(20px,2.35vw,38px) clamp(20px,2.35vw,38px);border:2px solid #a6495e;box-shadow:inset 0 0 0 4px #ffe9d5,0 4px #ab4f58}
+.boards:before{content:'';position:absolute;inset:6px;border:2px dashed #c4607077;pointer-events:none;border-radius:14px}
+#kitchen .supply{background:linear-gradient(#9a5059 0 2%,transparent 2% 96%,#63354a 96%),repeating-linear-gradient(90deg,#834759 0 3px,#a65b64 3px 8px,#b8676b 9px 9vw);box-shadow:inset 0 6px #e48c72,inset 0 -7px #794156;border-top:3px solid #713449}
+#kitchen .piece>b{border-color:#743e52;color:#642e45;background:#fff2d8;border-width:1.7px}
+#kitchen .piece:is(.complete,[data-state=ready])>b{background:#227864;color:#fffbea}
+#kitchen .piece[data-state=burnt]>b{background:#972f45;color:white}
+.tray:nth-child(4n+1){--dish:#ffd699;--edge2:#dd875e}
+.tray:nth-child(4n+2){--dish:#c1eadc;--edge2:#6db3ae}
+.tray:nth-child(4n+3){--dish:#ffd0d9;--edge2:#e48a99}
+.tray:nth-child(4n){--dish:#e3d4fa;--edge2:#9d89c4}
+#kitchen button.tray{border:2.5px solid #683d50;background:radial-gradient(ellipse,#fff4dd 2%,var(--dish) 88%);border-radius:18%/29%;box-shadow:inset 0 0 0 4px #fff3da,inset 0 9px 0 4px var(--edge2),0 4px var(--edge2),0 7px #693b4c}
+#kitchen button.tray.held{box-shadow:inset 0 0 0 5px #fff570,0 0 0 4px #ffdd63,0 6px #75394a}
+#kitchen button.tray b{bottom:-3%;border-radius:9px;box-shadow:0 2px #693b4c}
+.supply .rack{gap:1.7vh min(1.7vw,22px)}
+.toolcode{top:1%;left:-1%;border:1.5px solid #58354a;letter-spacing:.02em}
+@media(max-aspect-ratio:6/5){
+ #kitchen{--win:34%;--shelf:18%}
+ #kitchen.multi{--win:31%;--shelf:24%}
+ #kitchen.many{--win:31%;--shelf:27%}
+ #kitchen.compact{--win:33%;--shelf:22%}
+ #kitchen.lesson{--win:34%;--shelf:18%}
+ .hud:before,.hud:after{display:none}
+ .hud .earn{min-width:17vw}
+ .hud .circle{border-width:1.5px}
+ .roundTag{font-size: .94em}
+ .seats{width:96%;padding:0;gap:2%;height:69%}
+ .seat{max-width:38%}
+ .seats .ticket{padding:1px 4px 4px;min-height:39%;border-radius:14px;border-width:2px;box-shadow:0 2px #703a4f}
+ .ticket .dish{font-size:clamp(11px,3.1vw,16px);line-height:1.08}
+ .ticket .dish .food{height:3.85vh;width:4vh}
+ .many .ticket .dish .food{height:3.2vh}
+ .ticket .bar{height:5px}
+ .seats .guest{height:51%;bottom:0}
+ .curtains{left:-6%;height:88%;bottom:auto;top:0}
+ .curtains:last-child{right:-6%}
+ .festoon{width:175%;left:-38%;height:23%}
+ #runner{height:44%;bottom:1%}
+ .work{padding:1.4vh 2.4% 1.3vh}
+ .range{border-radius:16px;border-width:2px;box-shadow:inset 0 -4px #58769a,0 3px #533a58}
+ .boards{border-radius:16px}
+ #kitchen .supply{padding:1.5vh 2% 2.3vh}
+ #kitchen button.tray{border-radius:16px;border-width:2px;box-shadow:inset 0 0 0 2px #fff3da,inset 0 5px 0 2px var(--edge2),0 3px var(--edge2),0 5px #693b4c}
+ .supply .rack{gap:1.5vh 2vw}
+ .toolcode{top:-3%}
+}
+@media(max-height:600px) and (min-aspect-ratio:6/5){
+ #kitchen{--win:37%;--shelf:21%}
+ #kitchen.many{--win:33%;--shelf:29%}
+ #kitchen.lesson{--win:35%;--shelf:19%}
+ .seats .ticket{border-radius:12px;padding:0 4px 3px;top:2%;border-width:2px;box-shadow:0 2px #672f43}
+ .ticket .dish{font-size:11px}
+ .ticket .dish .food{height:5.6vh;width:5.6vh}
+ .seats{width:86%;padding:0 2%}
+ .seats .guest{height:49%}
+ .seat{max-width:26vw}
+ .range{box-shadow:0 3px #594a70;border-radius:14px}
+ .work{padding-top:1.5vh}
+ #kitchen button.tray{border-radius:10px;box-shadow:inset 0 0 0 2px #fff3da,0 2px #693b4c;border-width:2px}
+ #kitchen.many button.tray b{bottom:14%}
+ .toolcode{padding:2px 4px}
+ .hud:before,.hud:after{display:none}
+}
+@media(prefers-reduced-motion:reduce){#kitchen *{animation-duration:.001s!important;animation-iteration-count:1!important}}
+/* Keep the guests' faces visible when Miso crosses the middle seat. */
+#runner{height:45%;bottom:1%}
+.rail{top:61%;bottom:26%}
+.panorama{bottom:38%}
+.tiles{top:72%}
+.seats .guest{bottom:6.7%;height:52%}
+@media(max-aspect-ratio:6/5){
+ #runner{height:43%}
+ .seats .guest{height:49%;bottom:5.5%}
+ #kitchen.nine .rack{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-height:600px) and (min-aspect-ratio:6/5){
+ .seats .guest{height:46%}
+ .seats .ticket{padding:0 4px 2px}
+}
+body:has(dialog[open]) #kitchen *{animation-play-state:paused}
+#kitchen:not(.many) .supply{background:linear-gradient(#955468 0 3%,transparent 3% 95%,#66324d 95%),repeating-linear-gradient(90deg,#884759 0 3px,#a65b64 3px 8px,#b8676b 9px 9vw)}
+#kitchen .plate.held .food,#kitchen .cooker.held .inset{opacity:.23}
+#kitchen .piece.held .stock{opacity:.65}
+#kitchen .pump.held .machine{opacity:.7}
 
 </style>
 <!--
@@ -563,7 +692,7 @@ function rules(n){
  pick(older.slice().sort((a,b)=>Math.sin(a.level*8+n)-Math.sin(b.level*8+n)));
  const shelf=goods().sort((a,b)=>Number(needsHeat(b))-Number(needsHeat(a))||Object.keys(art).indexOf(a)-Object.keys(art).indexOf(b));
  return {n,chapter,dishes:[...dishes,soda,bottled],soda,shelf,seconds:55+Math.round(n*.85),target:55+Math.round(3.05*n),
- patience:30-11*t,collect:8-4*t,arrival:7.4-3.5*t,seats:n<4?2:3,burn:10-5*t};
+ patience:30-11*t,arrival:7.4-3.5*t,seats:n<4?2:3,burn:10-5*t};
 }
 const stationFor=k=>({Potato:'Fryer',Shrimp:'Fryer',Falafel:'Fryer',Wrapper:'Fryer',Dough:'Oven',Bread:'Oven',Pasta:'Pot',Noodles:'Pot',Rice:'Pot',Ricecake:'Pot',Broth:'Pot',Dumpling:'Steamer'})[k]||(needsHeat(k)?'Pan':'Plate');
 const mixed=d=>['drink','cup'].includes(d.art);
@@ -608,7 +737,7 @@ function logo(){
  return svg('-10 -16 636 160',line(ink,43,5)+line(ink,43,0)+line(cream,35,1)+line('#ca4032',23,2)+line('#f75b45',23,0)+star(280,20,.78)+star(314,110,.55)+g('translate(385 2) rotate(10)',p('M7 17C-18 1 0 -9 7 0C15 -9 29 1 7 17Z','#ffbf38',ink,3)),3,'logo');
 }
 const spatula=g('rotate(-20 74 233)',r(68,149,12,123,6,'#c3d4db')+r(60,211,28,84,12,mint)+r(43,93,62,79,16,'#dbe6e9')+p('M58 110v32M74 110v32M90 110v32','none','#667385',6)+p('M54 103h28','none',white,4),'flipper');
-function chef(){
+function chef(moving=false){
  const hat=p('M149 104L138 71C86 54 127 -2 162 22C174 -9 228 -7 239 20C286 2 307 63 259 73L251 104Z',white)+p('M155 86Q201 73 252 86M171 66l-6-19M227 66l5-17','none','#e7cbb2',5);
  const face=p('M110 129Q106 57 123 61Q140 59 164 86Q202 79 234 86Q266 53 280 64Q290 71 289 130C330 196 286 244 200 244C112 244 69 196 110 129Z',orange)+
  flip(p('M121 116L124 79Q134 82 150 101Z','#ff9074','none')+p('M98 151l29 9-31 4M98 174l27 4-24 9','#d87434','none'))+
@@ -616,6 +745,7 @@ function chef(){
  p('M174 87l7 21q4 9 8-20M192 85l8 33q5 5 9-33M214 87l5 23q4 1 10-22','#df732f','none')+
  flip(e(153,159,8.5,12,ink,'none')+c(155,155,3,white,'none')+e(133,181,15,8,'#ff8f77','none')+p('M111 175l-30-6M112 186l-25 6','none',ink,4))+
  p('M179 184Q184 217 200 216Q216 216 221 184Z','#ef7977')+p('M170 178Q184 193 200 176Q216 193 230 178',cream)+p('M193 168Q200 164 207 168L200 175Z',ink);
+ if(moving)return runner(face,hat);
  const body=p('M113 340Q102 212 200 211Q297 211 287 340Z',white)+p('M140 334v-60h120v60',mint)+p('M132 227Q200 250 267 225L260 248L201 265L142 246Z',mint)+p('M201 257Q148 241 168 286L199 268Q248 300 225 254Z','#31ac9e')+c(200,261,13,mint);
  const paw=p('M126 278Q115 294 82 273C52 276 44 254 46 237Q50 211 81 218Q92 218 98 232Q119 238 126 251',orange)+p('M58 233l1 9M72 230l2 10','none',ink,4);
  return svg('0 -10 400 360',body+g('',spatula+paw,'wave')+g('',face+g('translate(-7 -3) rotate(-6 200 82)',hat),'head')+p('M248 325C245 291 261 280 280 280C304 278 318 303 307 325Z',orange)+p('M270 317v-10M288 317v-10','none',ink,4),6,'chef');
@@ -684,7 +814,6 @@ const ketchup=svg('0 0 92 160',p('M34 47L41 9Q46 0 51 9L58 47Z',red)+r(24,36,44,
 const potPlant=svg('0 0 170 200',g('translate(25 0) scale(1.55)',sprig('#80bc66'))+g('translate(74 15) rotate(49) scale(1.2)',sprig('#a5d868'))+p('M26 109L43 183Q81 200 127 183L144 109Z',mint)+r(18,98,134,24,10,'#99e5c6')+g('translate(65 133) scale(1.6)',heart),4);
 const burgerPlate=svg('0 0 188 156',e(94,128,90,20,cream)+e(94,123,76,15,'#e8c6a4','none')+g('translate(19 1) scale(1.86)',meal(menu[1])),4);
 const sign=svg('0 0 186 148',p('M19 95L91 6L167 95')+c(91,9,5,gold)+r(5,66,176,74,14,'#30988a')+r(5,61,176,74,14,mint)+r(12,68,162,60,9,'none',cream)+'<text x="93" y="114" font-size="44" text-anchor="middle" font-weight="bold" fill="'+cream+'" stroke="'+cream+'" stroke-width="1.4" letter-spacing="2">OPEN</text>',4);
-const backdrop=svg('0 0 1200 400',r(0,0,1200,400,0,'#a9e4ec','none')+repeat(6,i=>g('translate('+(i*239-40)+' '+(75+i%3*38)+')',p('M0 36Q0 12 30 17Q55-18 77 18Q106 14 115 36Z',white,'none')))+repeat(13,i=>g('translate('+(i*109-63)+' '+(209+(i%4)*28)+')',r(0,0,107,220,6,['#ffd3a0','#fff9cf','#ffc7af'][i%3],'#e7a380')+p('M-6 3L8-27H99L113 3Z',i%2?'#ff9986':'#6ec7ba','#de9974')+repeat(3,j=>r(j*32+10,18,20,42,4,'#a8d5df',white))))+repeat(21,i=>c(i*64,370-38*Math.sin(i*4),75,i%3?'#97ce77':'#add989','none'))+repeat(5,i=>r(86+i*259,-20,17,450,0,'#ffdc9c','#d7985f')),4,'view');
 // Counter equipment and food at each stage of preparation.
 const flame=p('M13 2C15 8 23 11 19 19C15 26 2 22 4 13L8 8Q7 14 11 13Q9 8 13 2Z','#ff7033',ink,1.7)+p('M12 13Q18 20 12 21Q6 21 12 13Z','#ffea72','none');
 
@@ -812,6 +941,188 @@ function sound(k,t){
  seq.forEach((f,i)=>note(f,k==='bell'?.95:k==='tap'?.1:.37,i*(k==='cash'?.056:k==='bell'?.004:.105),k==='arrive'?.08:.16));
 }
 
+// The dining terrace changes with the five-round chapter.
+const terraces=[
+ ['#91ceed','#fff1ce','#b7c59d','#709e83','#ef92ac','#fff3c7','#ba6084'],
+ ['#f7a099','#fff3be','#d9a794','#ad7b88','#fa9475','#ffec9a','#8b6389'],
+ ['#83d3dc','#fff2b5','#a4b796','#418983','#fc8861','#ffcd54','#c95458'],
+ ['#393974','#ca8cbe','#8272a9','#465286','#eb5381','#ffb848','#be3454'],
+ ['#afb7f0','#ffe4ea','#beadd2','#9897c4','#ee91b4','#fff0fa','#ce688f'],
+ ['#50b7d2','#ffd695','#dea078','#ae6e78','#e5576b','#ffd269','#ae496a'],
+ ['#fe9986','#ffe094','#b896a0','#647596','#ff9166','#fbeba5','#397973'],
+ ['#a4cee9','#ffe1ca','#bcabcf','#7e8aaf','#ab89d4','#ffe3a0','#86588d'],
+ ['#354482','#fdadbf','#ad88ac','#565488','#db6796','#ffe371','#bc527a'],
+ ['#693d84','#ffbda8','#b46fb3','#6b5393','#e87898','#fcdd77','#b43c63']
+];
+const petal=(x,y,size,col)=>g('translate('+x+' '+y+') scale('+size+')',repeat(5,j=>g('rotate('+72*j+')',e(0,-5,4.1,5.2,col,'none')))+c(0,0,3.6,'#ffc254','none'));
+function landscape(j){
+ const [sky,light,far,near,bloom,petals]=terraces[j],night=[3,8,9].includes(j);
+ const grad='<defs><linearGradient id="horizon" x2="0" y2="1"><stop stop-color="'+sky+'"/><stop offset=".82" stop-color="'+light+'"/></linearGradient></defs>';
+ const clouds=repeat(8,i=>g('translate('+(i*203-65)+' '+(45+Math.abs(60*Math.cos(5*i)))+')',p('M-45 28Q-37 5 -13 14Q-4-27 34 3Q61-18 81 14Q120 10 128 28Z',night?'#ffe7e73d':'#fffaf1b5','none')));
+ const lanterns=repeat(35,i=>g('translate('+((57+i*113)%1398)+' '+(22+i*39%118)+') scale(.4)',p('M0-15Q1 0 10 0Q1 1 0 15Q-2 1-10 0Q-2 0 0-15','#fff4bf','none'),'twinkle'));
+ const town=repeat(13,i=>{
+ const y=156+Math.sin(i*7)*32,f=['#ffd4c3','#ffe5bd','#fff1ca','#f6c4cd'][(i+j)%4];
+ const roofs=[bloom,near,'#d67c87','#8e8bc6'],roof=roofs[(i+j)%4],orient=[3,4,6,8].includes(j);
+ const house=r(0,0,112,140,6,night?near:f,'none')+r(7,-30,17,28,3,roof,'none')+
+ p(orient?'M-20 -8Q6 -3 52 -41Q95 -6 128 -8L114 6H-3Z':'M-6 4L15-32H96L118 4Z',roof,'none')+p('M3 6H109','none','#643d5638',6)+
+ repeat(3,k=>r(k*32+13,21,16,33,8,night?'#ffde95':far,night?far:white)+r(k*32+13,70,16,33,6,night?'#ffbb8a':far,'none'));
+ return g('translate('+(i*117-43)+' '+y+')',house);
+ });
+ const trees=repeat(18,i=>{
+ const color=(i+j)%3?near:bloom;
+ return g('translate('+(i*83-9)+' '+(182+Math.sin(i*13)*29)+')',r(-5,6,10,108,4,'#866078','none')+
+ c(-16,7,33,color,'none')+c(0,-13,32,color,'none')+c(21,8,29,color,'none')+c(-12,-20,16,'#ffffff24','none')+
+ repeat(5,k=>c(k*13-31,7+Math.sin(k*i)*12,3,'#fff4c580','none')));
+ });
+ const scene=grad+r(0,0,1400,300,0,'url(#horizon)','none')+
+ c(740,93,62,'#fffed84d','none')+c(740,93,44,'#fffbce','none')+(night?c(757,80,37,sky,'none')+lanterns:'')+clouds+
+ p('M0 90Q100 55 280 140Q443 48 626 165Q880 51 1140 135Q1320 20 1400 100V300H0Z',far,'none')+town+trees+
+ repeat(25,i=>c(i*61,261+Math.sin(i*15)*17,49,j===4?'#f4b0c5':night?'#514875':'#7bad88','none'))+
+ repeat(85,i=>petal(17+(i*149)%1400,225+(i*91)%53,.42+i%4*.17,i%2?petals:bloom));
+ return svg('0 0 1400 276',scene,3,'hills').replace('<svg ','<svg preserveAspectRatio="xMidYMid slice" ');
+}
+function sides(j){
+ const [,,,,bloom,petals,curtain]=terraces[j];
+ const drape=p('M0-4H195Q182 78 54 144Q85 164 101 236Q72 267 0 244Z',curtain,'#653c58',4)+
+ p('M64-4Q75 55 31 128M123 0Q121 59 47 131M50 159Q81 201 79 224','none','#ffc3c75c',12)+
+ p('M182 0Q163 82 46 141M59 153Q83 180 95 232','none','#ffdba1',5)+g('rotate(8 35 142)',r(-4,135,74,16,8,'#efac70','#824445')+p('M57 151q18 7 12 34','none','#bf7c54',4)+petal(66,145,1.6,petals));
+ const hanging=p('M0 32Q91 69 231 0','none','#466051',5)+repeat(13,i=>{
+ const x=i*17,y=34+Math.sin(i*.34)*11-i*2;
+ return g('translate('+x+' '+y+') rotate('+(-30+i%3*27)+')',e(0,7,8,17,i%2?'#529472':'#86b578','#42645a')+(i%3===0?petal(-6,12,1.18,petals):''));
+ });
+ const bouquet=repeat(19,i=>g('translate('+(13+i*7.6)+' '+(237-Math.sin(i*3.21)*16)+') rotate('+(-67+i*7)+')',e(0,-12,10,24,i%2?'#649668':'#87bd85','#4d755c')+petal(0,-28,1+i%3*.23,[petals,bloom,'#fff5da'][i%3])))+
+ r(-15,246,187,68,13,'#ba6c67','#75404c')+r(-25,237,206,18,9,'#fdba83','#75404c')+repeat(5,i=>petal(15+i*32,272,.83,'#ffe2bc'));
+ return svg('0 0 236 290',drape+hanging+bouquet,2,'curtains');
+}
+function lights(j){
+ let s='';
+ const lantern=[3,4,6,8].includes(j);
+ for(let i=0;i<4;i++){
+ s+=g('translate('+(i*300)+' -6)',p('M0 0Q150 74 300 0','none','#674557',4)+repeat(6,k=>{
+ const x=k*50+25,y=148*x/300*(1-x/300);
+ return g('translate('+x+' '+y+')',c(0,14,18,'#ffef9740','none')+r(-4,0,8,12,3,'#74524e','none')+(lantern? r(-10,9,20,25,7,'#ff8e68','#843e41')+r(-6,12,12,18,6,'#ffce77','none'):e(0,14,6.5,9,'#fff2a0','#dc965b')),'bulb');
+ }));
+ }
+ return svg('0 0 1200 74',s,2,'festoon').replace('<svg ','<svg preserveAspectRatio="none" ');
+}
+function terrace(q){
+ const j=q.chapter;
+ return '<div class="panorama">'+landscape(j)+lights(j)+sides(j)+sides(j)+'</div><div class="rail"></div><div class="tiles"></div>';
+}
+function runner(face,hat){
+ const tail=p('M147 301Q85 322 73 268Q71 231 45 239Q16 244 37 289Q67 358 151 337Z',orange)+p('M43 290L74 276M58 312L85 298M86 332L102 309','none','#d56a33',11);
+ const shoe=p('M138 304L136 354Q115 383 162 382Q183 382 181 362L186 312Z',orange)+p('M135 356Q172 342 181 365L177 376Q138 385 129 368Z',cream,'none');
+ const apron=p('M126 319Q114 263 161 221H241Q285 262 274 319Q207 362 126 319Z',cream)+
+ p('M158 233L182 235V257H222V235H249L267 326Q205 354 133 326Z','#e9627f')+
+ p('M143 308Q203 328 257 308','none','#ffc29e',7)+p('M165 224L234 224L207 262L190 262Z','#6bc1a3')+c(200,254,12,'#ffd26d')+
+ g('translate(189 273)',p('M12 21C-8 7 6 -2 12 7C18 -2 32 7 12 21Z',cream,'none'));
+ const arms=flip(p('M140 258Q92 270 103 305Q120 332 147 300L158 275',orange)+p('M112 296l5 8m6-12 5 9','none','#b0613d',4));
+ const eyes=g('translate(0 -2)',face+g('translate(-7 -3) rotate(-6 200 82)',hat)+petal(257,77,1.58,'#ff7186'));
+ const body=g('',tail,'tail')+g('',shoe,'stepOne')+g('translate(400 0) scale(-1 1)',g('',shoe,'stepTwo'))+apron+g('',eyes,'muzzle')+g('',arms,'arms');
+ return '<div id="runner" aria-hidden="true"><div class="shadow"></div><div class="stride"><div class="pose">'+svg('0 -10 400 400',body,7,'mascot')+'<div class="parcel"></div><div class="mitts">'+svg('0 -10 400 400',flip(e(142,308,23,20,orange)+p('M135 314l2 5m9-7 2 5','none','#bb6135',4)),6)+'</div></div></div></div>';
+}
+// Miso works in the aisle. Movement follows the player's hands, never gates the clock or input.
+function setupRunner(){
+ const el=$('#runner');
+ game.actor={el,hand:el.querySelector('.parcel'),x:game.seats===3?.355:.50,aim:.5,phase:'idle',rest:1.3,clock:0,src:'',dst:'',direction:1,art:'',reduced:matchMedia('(prefers-reduced-motion: reduce)').matches};
+ positionActor(game.actor);
+}
+function positionActor(a){
+ a.el.style.left=a.x*100+'%';
+ a.el.classList.toggle('leftward',a.direction<0);
+}
+function aimAt(id){
+ const box=at(id).getBoundingClientRect();
+ return Math.min(.925,Math.max(.075,(box.left+box.width/2)/innerWidth));
+}
+function stageActor(a,next,aim,duration){
+ a.phase=next;a.from=a.x;a.aim=aim;a.clock=0;
+ if(Math.abs(aim-a.x)>.018)a.direction=aim>a.x?1:-1;
+ a.duration=a.reduced?.04:duration;
+ a.el.dataset.pose=next;
+ a.el.classList.toggle('walking',Math.abs(aim-a.x)>.023&&!a.reduced);
+}
+function restActor(a){
+ a.hand.innerHTML='';a.el.classList.remove('loaded');a.src='';a.dst='';a.art='';a.cursor=null;a.rest=1.65+Math.random()*1.8;
+ stageActor(a,'idle',a.x,1);
+}
+function releaseActor(){
+ const a=game?.actor;
+ if(a&&!a.dst&&a.src)restActor(a);
+}
+function takeItem(id){
+ const a=game.actor;
+ if(!a||!pickable(id))return;
+ if(a.src===id&&!a.dst)return;
+ restActor(a);a.src=id;a.art=carried(id);
+ const x=aimAt(id);
+ stageActor(a,'approach',x,.09+.35*Math.abs(a.x-x));
+}
+function sendItem(id){
+ const a=game.actor;
+ if(!a)return;
+ a.dst=id;
+ if(!a.src)stageActor(a,'pour',aimAt(id),.31);
+ else if(a.phase==='holding')walkToDrop(a);
+ else if(a.phase==='approach')a.duration=Math.min(a.duration,a.clock+.17);
+}
+function walkToDrop(a){
+ const x=aimAt(a.dst);
+ stageActor(a,'carry',x,.21+.43*Math.abs(x-a.x));
+}
+function handoff(a,pickup){
+ if(a.reduced)return;
+ const source=at(pickup?a.src:a.dst);
+ const dest=a.hand;
+ const u=source.getBoundingClientRect(),v=dest.getBoundingClientRect();
+ const dx=u.left+u.width/2-v.left-v.width/2,dy=u.top+u.height*(source.classList.contains('seat')?.52:.39)-v.top-v.height/2;
+ const token=document.createElement('div');token.className='transfer';token.innerHTML=a.art;
+ token.style.cssText='width:'+v.width+'px;height:'+v.height+'px;left:'+v.left+'px;top:'+v.top+'px';
+ $('#kitchen').append(token);
+ const steps=[{transform:'translate('+dx+'px,'+dy+'px) scale(.76)'},{transform:'translate('+dx*.48+'px,'+(dy*.5-21)+'px) rotate(14deg)'},{transform:'none'}];
+ const fly=token.animate(pickup?steps:steps.reverse(),{duration:145,easing:'ease-out'});
+ fly.onfinish=()=>token.remove();
+}
+function moveChef(dt){
+ const a=game.actor;
+ if(!a)return;
+ a.clock+=dt;
+ if(a.phase==='idle'){
+ if(!a.reduced&&a.clock>a.rest&&!held&&!pointer){
+ const busy=game.tools.findIndex(t=>t.state==='cooking');
+ let spot=busy>=0?aimAt('tool'+busy):a.x>.5?.32:.68;
+ if(Math.abs(a.x-spot)<.06)spot=a.x>.5?.35:.65;
+ stageActor(a,'stroll',spot,.6+Math.abs(spot-a.x)*1.45);
+ }
+ return;
+ }
+ if(a.phase==='holding'){
+ if(ghost&&pointer&&a.cursor!=null){
+ const delta=a.cursor-a.x;
+ if(Math.abs(delta)>.025)a.direction=delta<0?-1:1;
+ a.el.classList.toggle('walking',Math.abs(delta)>.027&&!a.reduced);
+ a.x+=delta*Math.min(1,dt*10);positionActor(a);
+ }else a.el.classList.remove('walking');
+ return;
+ }
+ const t=Math.min(1,a.clock/a.duration);
+ a.x=a.from+(a.aim-a.from)*t*t*(3-2*t);positionActor(a);
+ if(t<1)return;
+ switch(a.phase){
+ case 'approach':
+  stageActor(a,'reach',a.x,.14);handoff(a,true);break;
+ case 'reach':
+  a.hand.innerHTML=a.art;a.el.classList.add('loaded');
+  if(a.dst)walkToDrop(a);else stageActor(a,'holding',a.x,1);
+  break;
+ case 'carry':
+  handoff(a,false);a.hand.innerHTML='';a.el.classList.remove('loaded');
+  stageActor(a,'place',a.x,.17);break;
+ case 'pour':stageActor(a,'place',a.x,.22);break;
+ default:restActor(a);
+ }
+}
+
 const $=s=>document.querySelector(s),app=$('#app'),modal=$('#modal');
 let save={level:1,stars:{},best:{},muted:false};
 try{Object.assign(save,JSON.parse(localStorage.getItem('miso_v1')||'{}'))}catch{}
@@ -884,7 +1195,7 @@ function help(back='closeBox()'){
  <div>${item('Patty')}<p><b>Pick up food</b>Drag from a tray to the matching station, or tap the item and then its destination. The stove starts automatically.</p></div>
  <div>${item('Patty',true)}<p><b>Make a dish</b>Move cooked food to either plate when it dings. Add toppings in any order. Drop burnt food or mistakes in the bin.</p></div>
  <div>${icon('book')}<p><b>Check the cookbook</b>Open the book during a shift to pause and look up ingredients. Use the mixer for made-to-order drinks.</p></div>
- <div>${icon('coin')}<p><b>Serve and collect</b>Bring the plate or drink to the guest. Tap their coins before they disappear.</p></div></div>
+ <div>${icon('coin')}<p><b>Serve a guest</b>Bring them the finished plate or drink. Payment is automatic. Serve quickly for a two-coin bonus.</p></div></div>
  ${!game?btn('start(1,true)','Practice with Miso','primary full'):''}${btn(back,'Got it',game?'primary full':'link')}`,back);
 }
 function recipes(q){
@@ -893,10 +1204,10 @@ function recipes(q){
 function brief(n){
  const q=rules(n);
  dialog('Round '+n,`<div class="eyebrow">${chapters[q.chapter]}</div>
- <div class="goal">${icon('coin')} Collect ${q.target} <span></span>${icon('time')}${q.seconds}s</div>
+ <div class="goal">${icon('coin')} Earn ${q.target} <span></span>${icon('time')}${q.seconds}s</div>
  ${!save.trained&&n===1?btn('start(1,true)','Practice with Miso','tutorialButton'):''}
  <h3>Today's recipes</h3>${recipes(q)}
- <p class="hint">Drag food or tap to pick up and place it. Collect coins within ${q.collect.toFixed(1)}s.</p>
+ <p class="hint">Drag food or tap to pick up and place it. You get paid as soon as you serve.</p>
  ${btn('start('+n+')',icon('play')+'Start cooking','primary full')}`,'home()',true);
 }
 function openRecipes(){
@@ -909,15 +1220,14 @@ const at=id=>$('[data-id="'+id+'"]');
 function start(n,lesson=false){
  resetHand();cancelAnimationFrame(frame);modal.close();enableSound();paused=false;
  const q=rules(n),equipment=stations(q);
- game={...q,time:q.seconds,cash:0,served:0,lost:0,missed:0,orders:Array(q.seats).fill(null),next:q.arrival*.67,deck:[],count:0,elapsed:0,
+ game={...q,time:q.seconds,cash:0,served:0,missed:0,orders:Array(q.seats).fill(null),next:q.arrival*.67,deck:[],count:0,elapsed:0,
  tools:equipment.map(kind=>({kind,parts:[],state:'idle'})),plates:[[],[]],sodaState:'idle',lesson:lesson?1:0};
  const size=q.shelf.length,cols=size<=6?size:Math.ceil(size/2);
- const sky=['#b1e9ef','#fde4ae','#ffc493','#a5a4df','#facadc','#a4e7ee','#ffba95','#edd1ed','#92bbe3','#ffd2b1'][q.chapter];
- app.innerHTML=`<section id="kitchen" class="${lesson?'lesson':''} ${size>6?'many':''} ${size>=7&&size<=8?'compact':''} ${size>4?'multi':''}" style="--cols:${cols};--total:${size};--sky:${sky};--scheme:${q.chapter*31}deg;--tools:${equipment.length}">
- <div class="hud"><strong>${lesson?'Practice':'Round '+n}</strong><div class="earn">${icon('coin')}<b id="cash">0</b><span>/ ${lesson?23:q.target}</span><i><u id="score"></u></i></div>
+ const theme=terraces[q.chapter];
+ app.innerHTML=`<section id="kitchen" class="${lesson?'lesson':''} ${size===9?'nine':''} ${size>6?'many':''} ${size>=7&&size<=8?'compact':''} ${size>4?'multi':''}" style="--cols:${cols};--total:${size};--blossom:${theme[4]};--drape:${theme[6]};--tools:${equipment.length}">
+ <div class="hud"><strong class="roundTag">${lesson?'Practice':'Round '+n}</strong><div class="earn">${icon('coin')}<b id="cash">0</b><span>/ ${lesson?23:q.target}</span><i><u id="score"></u></i></div>
  <strong id="clock">${icon('time')}<span></span></strong>${btn('openRecipes()',icon('book'),'circle cookbook','Recipes')}${soundBtn()}${btn('pause()',icon('pause'),'circle','Pause')}</div>
- <div class="window">${backdrop.replace('#a9e4ec',sky)}${awning}<div class="pass"></div>
- <div class="chefSpot">${chef()}<b>Miso</b></div>
+ <div class="window">${terrace(q)}${chef(true)}
  <div class="seats">${repeat(q.seats,i=>station('guest'+i,'seat seat'+i))}</div></div>
  <div class="bench"><div class="work">
  <div class="range">${equipment.map((k,i)=>station('tool'+i,'cooker '+k,'',k+' '+(i+1))).join('')}</div>
@@ -932,7 +1242,7 @@ function start(n,lesson=false){
  <div id="toast" aria-live="polite"></div>
  ${lesson?'<div class="lessonGuide"><span></span>'+btn('finishLesson()','Skip','skip')+'</div>':''}</section>`;
  game.orders.forEach((o,i)=>paint(i));game.tools.forEach((o,i)=>paintTool(i));paintPlate(0);paintPlate(1);paintPump();
- arrive(0);refresh();teach();previous=performance.now();frame=requestAnimationFrame(loop);
+ setupRunner();arrive(0);refresh();teach();previous=performance.now();frame=requestAnimationFrame(loop);
 }
 function arrive(i){
  const G=game;
@@ -944,7 +1254,7 @@ function arrive(i){
  if(G.deck[0]===G.last)G.deck.push(G.deck.shift());
  }
  const d=G.last=G.deck.shift(),id=(G.count*3+G.n-1)%8,patience=G.patience+(d.parts.length-2)*1.5;
- G.orders[i]={d,id,wait:patience,patience,collect:0};G.count++;
+ G.orders[i]={d,id,wait:patience,patience};G.count++;
  paint(i);sound('arrive');at('guest'+i).classList.add('enter');
 }
 function bar(which){return '<i class="bar '+which+'"><u></u></i>'}
@@ -952,8 +1262,16 @@ function paint(i){
  const b=at('guest'+i),o=game.orders[i];
  b.className='piece seat seat'+i;b.disabled=!o;
  if(!o){b.innerHTML='';b.setAttribute('aria-label','Empty seat');return}
- b.setAttribute('aria-label',o.collect?'Collect '+o.value:o.d.name);
- b.innerHTML=(o.collect?'<div class="thanks">Yum!</div>':'<div class="ticket"><div class="dish">'+food(o.d)+'<b>'+o.d.name+'</b></div>'+bar('patience')+'</div>')+guest(o.id,!!o.collect)+(o.collect?'<div class="money">'+icon('coin')+'<b>+'+o.value+'</b>'+bar('expiry')+'</div>':'');
+ b.setAttribute('aria-label',o.d.name);
+ b.innerHTML='<div class="ticket"><div class="dish">'+food(o.d)+'<b>'+o.d.name+'</b></div>'+bar('patience')+'</div>'+guest(o.id);
+}
+function thankGuest(i,o,amount){
+ const b=at('guest'+i),happy=document.createElement('div');
+ happy.className='depart';happy.style.left=b.offsetLeft+'px';happy.style.width=b.offsetWidth+'px';
+ happy.innerHTML=guest(o.id,true)+'<span>+'+amount+icon('coin')+'</span>';
+ $('.seats').append(happy);
+ happy.onanimationend=ev=>{if(ev.target===happy)happy.remove()};
+ $('.earn').animate([{scale:1},{scale:1.08},{scale:1}],{duration:310});
 }
 function paintTool(i){
  const t=game.tools[i],b=at('tool'+i),k=t.kind;
@@ -988,7 +1306,8 @@ function clearSeat(i){
  if(G.orders.every(o=>!o))G.next=Math.min(G.next,.8);
 }
 let held='',pointer=null,ghost=null;
-function resetHand(){
+function resetHand(keep=false){
+ if(keep!==true)releaseActor();
  held='';pointer=null;ghost?.remove();ghost=null;
  document.querySelectorAll('.held,.over').forEach(b=>b.classList.remove('held','over'));
 }
@@ -997,16 +1316,14 @@ const lessonSteps=[
  ['tool0','dish0','Move the cooked patty to the plate.'],
  ['rawBun','dish0','Add a bun to the same plate.'],
  ['dish0','guest0','Bring the burger to the bear.'],
- ['guest0','','Tap the coins to bank your earnings.'],
  ['pump','','Tap the red fountain to pour Orange Fizz.'],
  ['pump','guest1','Bring the drink to the next guest.'],
- ['guest1','','Collect payment to finish practice.']
 ];
 function teach(){
  const G=game;if(!G?.lesson)return;
  document.querySelectorAll('.target').forEach(el=>el.classList.remove('target'));
  const [a,b,msg]=lessonSteps[G.lesson];
- const wait=G.lesson===2&&G.tools[0].state==='cooking'||G.lesson===7&&G.sodaState==='pouring';
+ const wait=G.lesson===2&&G.tools[0].state==='cooking'||G.lesson===6&&G.sodaState==='pouring';
  $('.lessonGuide span').textContent=wait?(G.lesson===2?'The hob lights itself. Wait for the ding.':'Wait for the cup to fill.') : msg;
  if(!wait){at(a).classList.add('target');if(b)at(b).classList.add('target')}
 }
@@ -1015,8 +1332,8 @@ function finishLesson(){
 }
 function advance(){
  const G=game;if(!G.lesson)return;
- if(++G.lesson===6)arrive(1);
- if(G.lesson>8){
+ if(++G.lesson===5)arrive(1);
+ if(G.lesson>6){
  G.ended=true;sound('win');save.trained=true;persist();
  dialog('Ready for service!',chef().replace('class="chef"','style="width:130px;height:110px;margin:auto"')+'<p>Use the cookbook whenever you want. It pauses the clock.</p>'+btn('start(1)','Start round 1','primary full'),'home()');return
  }
@@ -1055,9 +1372,6 @@ function change(src,dst){
  }
  const id=+dst.slice(-1);
  if(!src){
- if(dst.startsWith('guest')&&G.orders[id]?.collect){
- const amount=G.orders[id].value;G.cash+=amount;G.served++;sound('cash');pop(id,'+'+amount);clearSeat(id);return true;
- }
  if(dst==='pump'&&G.sodaState==='idle'){
  G.sodaState='pouring';G.pour=1.45;paintPump();sound('pour',1.45);return true;
  }
@@ -1071,12 +1385,15 @@ function change(src,dst){
  if(tool?.state==='burnt')return reject('Burnt! Drop it in the bin.');
  if(dst.startsWith('guest')){
  const o=G.orders[id];
- if(!o||o.collect)return false;
+ if(!o)return false;
  let d=src==='water'?bottled:src==='pump'?G.soda:src.startsWith('dish')?plated(G.plates[+src.slice(4)]):tool?.d;
  if(!d)return reject('Finish the dish before serving.');
  if(d!==o.d)return reject('That belongs to a different order.');
- consume(src);o.collect=G.collect;o.value=d.price+(o.wait>o.patience*.55?2:0);
- sound('serve');paint(id);return true;
+ consume(src);
+ const amount=d.price+(o.wait>o.patience*.55?2:0);
+ G.cash+=amount;G.served++;
+ sound('cash');thankGuest(id,o,amount);clearSeat(id);
+ return true;
  }
  if(dst.startsWith('tool')&&src.startsWith('raw')){
  const t=G.tools[id],k=src.slice(3);
@@ -1104,29 +1421,21 @@ function change(src,dst){
  }
  return reject('Try another spot.');
 }
-function act(src,dst,drag=false){
- const visual=src&&pickable(src)?carried(src):null;
- resetHand();$('#toast')?.classList.remove('show');
+function act(src,dst){
+ if(src&&pickable(src))takeItem(src);
+ resetHand(true);$('#toast')?.classList.remove('show');
  if(change(src,dst)){
- if(visual&&!drag){
- const a=at(src).getBoundingClientRect(),b=at(dst).getBoundingClientRect();
- const f=document.createElement('div');f.className='floating';f.innerHTML=visual;
- f.style.left=a.left+a.width/2+'px';f.style.top=a.top+a.height/2+'px';document.body.append(f);
- f.animate([{}, {translate:(b.left+b.width/2-a.left-a.width/2)+'px '+(b.top+b.height/2-a.top-a.height/2)+'px',opacity:.3}],{duration:220,easing:'ease-out'}).onfinish=()=>f.remove();
- }
- $('.chefSpot')?.animate([{rotate:'0deg'},{rotate:'-4deg'},{rotate:'0deg'}],{duration:300});
- advance();refresh();
- }
+  sendItem(dst);advance();refresh();
+ }else releaseActor();
 }
 function tap(id){
  if(!game||game.ended||paused)return;
  if(held===id){resetHand();return}
- if(id.startsWith('guest')&&game.orders[+id.slice(-1)]?.collect){act('',id);return}
  if(held&&!id.startsWith('raw')&&id!=='water'){act(held,id);return}
  resetHand();
  if(pickable(id)){
  if(game.lesson&&lessonSteps[game.lesson][0]!==id){hint('Use the highlighted spots to practice.');return}
- held=id;at(id).classList.add('held');sound('tap');
+ held=id;takeItem(id);at(id).classList.add('held');sound('tap');
  if(id.startsWith('tool')&&game.tools[+id.slice(-1)].state==='burnt')hint('Drop burnt food in the bin.');
  }else act('',id)
 }
@@ -1142,10 +1451,11 @@ app.addEventListener('pointermove',ev=>{
  const {x,y,id}=pointer;
  if(!ghost&&Math.hypot(x-ev.clientX,y-ev.clientY)>7&&pickable(id)){
  if(held)at(held)?.classList.remove('held');
- held=id;at(id).classList.add('held');ghost=document.createElement('div');ghost.className='floating';
+ held=id;takeItem(id);at(id).classList.add('held');ghost=document.createElement('div');ghost.className='floating';
  ghost.innerHTML=carried(id);document.body.append(ghost);sound('tap');
  }
  if(!ghost)return;
+ game.actor.cursor=Math.min(.925,Math.max(.075,ev.clientX/innerWidth));
  ghost.style.left=ev.clientX+'px';ghost.style.top=ev.clientY+'px';
  $('.over')?.classList.remove('over');const target=under(ev);
  if(target&&target!==id)at(target).classList.add('over');
@@ -1178,9 +1488,6 @@ function update(dt){
  if(G.lesson)return;
  G.orders.forEach((o,i)=>{
  if(!o)return;
- if(o.collect){
- o.collect-=dt;if(o.collect<=0){G.lost+=o.value;pop(i,'Coins lost',true);sound('oops');clearSeat(i)}return;
- }
  o.wait-=dt;if(o.wait<=0){G.missed++;pop(i,'Left!',true);sound('oops');clearSeat(i)}
  });
  G.next-=dt;
@@ -1201,7 +1508,7 @@ function refresh(){
  const s=Math.ceil(G.time);$('#clock span').textContent=G.lesson?'∞':Math.floor(s/60)+':'+String(s%60).padStart(2,'0');
  $('#clock').classList.toggle('low',s<=10);
  G.orders.forEach((o,i)=>{
- if(o)fill(at('guest'+i).querySelector('u'),o.collect?o.collect/G.collect:o.wait/o.patience,true);
+ if(o)fill(at('guest'+i).querySelector('u'),o.wait/o.patience,true);
  });
  G.tools.forEach((t,i)=>{
  const bar=at('tool'+i).querySelector('u');
@@ -1213,19 +1520,18 @@ function loop(now){
  if(now-previous<30){frame=requestAnimationFrame(loop);return}
  const dt=(now-previous)/1000;previous=now;
  if(dt>2){pause();return}
- update(dt);if(game.ended)return;refresh();frame=requestAnimationFrame(loop);
+ update(dt);if(game.ended)return;moveChef(dt);refresh();frame=requestAnimationFrame(loop);
 }
 function endRound(){
  const G=game;G.ended=true;
- G.lost+=G.orders.reduce((a,o)=>a+(o?.collect?o.value:0),0);
  const win=G.cash>=G.target,n=G.n,rank=win?1+Number(G.cash>=G.target*1.12)+Number(G.cash>=G.target*1.24):0;
  save.best[n]=Math.max(save.best[n]||0,G.cash);
  if(win){save.level=Math.max(save.level,Math.min(n+1,50));save.stars[n]=Math.max(rank,save.stars[n]||0)}
  persist();sound(win?'win':'lost');
  dialog(win?n===50?'Diner complete!':'Round cleared!':'Time’s up!',`<div class="result">${win?stars(rank):chef()}</div>
  <div class="goal">${icon('coin')}${G.cash} / ${G.target}</div>
- <p>${G.served} paid · ${G.missed} left · ${G.lost} coins missed</p>
- <p class="hint">${win?n===50?'All 50 rounds cleared. Miso’s menu is complete!':'Up next · '+menu.filter(d=>d.level===n+1).map(d=>d.name).join(' & '):'You needed '+(G.target-G.cash)+' more coins. '+(G.lost?'Tap the coins as soon as you serve.':'Try cooking two orders at once.')}</p>
+ <p>${G.served} served · ${G.missed} left hungry</p>
+ <p class="hint">${win?n===50?'All 50 rounds cleared. Miso’s menu is complete!':'Up next · '+menu.filter(d=>d.level===n+1).map(d=>d.name).join(' & '):'You needed '+(G.target-G.cash)+' more coins. Try preparing two orders at once.'}</p>
  ${win&&n<50?btn('brief('+(n+1)+')','Next round'+icon('arrow'),'primary full'):btn('start('+n+')',icon('retry')+'Try again','primary full')}
  <div class="pair">${btn('home()',icon('home')+'Home')}${win&&n<50?btn('start('+n+')',icon('retry')+'Replay'):btn('home();rounds()',icon('rounds')+'Rounds')}</div>`,'home()');
  if(win)for(let i=0;i<46;i++){
